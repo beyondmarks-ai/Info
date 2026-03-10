@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: #121212;
+  --surface-elevated: #1e1e1e;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --accent: #14b8a6;
+}
+
+html {
+  background-color: #121212;
+}
+
+body {
+  @apply bg-surface text-text-primary antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+  min-height: 100vh;
+}
+
+/* Masonry grid: full width, larger gaps for premium look */
+.masonry-grid {
+  display: flex;
+  margin-left: -1.25rem;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.masonry-grid_column {
+  padding-left: 1.25rem;
+  background-clip: padding-box;
+}
+
+.masonry-grid_column > * {
+  margin-bottom: 1.25rem;
+}
+
+/* Notes sidebar: professional scrollbar and content */
+.notes-sidebar-content {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.4) transparent;
+}
+
+.notes-sidebar-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.notes-sidebar-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.notes-sidebar-content::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 3px;
+}
+
+.notes-sidebar-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}

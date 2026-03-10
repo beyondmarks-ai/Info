@@ -1,0 +1,19 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Categories: id = document id, field "label"
+    // Anyone can read; allow write for now (tighten with auth later)
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow create, update, delete: if true;
+    }
+
+    // Infographics: auto-generated doc ids, fields below
+    match /infographics/{infographicId} {
+      allow read: if true;
+      allow create, update, delete: if true;
+    }
+  }
+}
