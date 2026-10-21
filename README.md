@@ -76,3 +76,10 @@ npm start
    - Import the GitHub repo in [Vercel](https://vercel.com).
    - Add **Environment Variables** from your Firebase config (same names as in `.env.local.example`).
    - Deploy. The app will use the env vars you set in the dashboard.
+
+<!-- beyond-marks-credit:start -->
+---
+### Built by Beyond Marks AI Academy
+
+Developed by **Rakesh Kumar** at [Beyond Marks AI Academy](https://beyondmarks.ai).
+<!-- beyond-marks-credit:end -->
